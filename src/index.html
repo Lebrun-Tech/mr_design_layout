@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/src/output.css" rel="stylesheet" />
+    <title>Design Layout</title>
+  </head>
+  <body class="bg-gray-900">
+    <h2 class="m-4 text-xl text-gray-100 sm:text-3xl">Equal Section</h2>
+    <div class="m-4 mb-8 grid gap-4 sm:grid-cols-4">
+      <div class="min-h-[100px] rounded-lg bg-orange-500"></div>
+      <div class="min-h-[100px] rounded-lg bg-teal-500"></div>
+      <div class="min-h-[100px] rounded-lg bg-red-500"></div>
+      <div class="min-h-[100px] rounded-lg bg-cyan-500"></div>
+    </div>
+
+    <h2 class="p m-4 text-xl text-gray-100 sm:text-3xl">Non Equal Section</h2>
+    <div class="m-4 grid gap-4 sm:grid-cols-4">
+      <div class="min-h-[100px] rounded-lg bg-orange-500"></div>
+      <div class="min-h-[100px] rounded-lg bg-teal-500 sm:col-span-3"></div>
+    </div>
+
+    <h2 class="p m-4 text-xl text-gray-100 sm:text-3xl">
+      Another Non Equal Section
+    </h2>
+    <div class="m-4 grid gap-4 sm:grid-cols-4">
+      <div class="hidden min-h-[100px] rounded-lg bg-orange-500 sm:block"></div>
+      <div
+        class="min-h-[100px] rounded-lg bg-teal-500 sm:col-span-3 lg:col-span-2"
+      ></div>
+      <div class="hidden min-h-[100px] rounded-lg bg-red-500 lg:block"></div>
+    </div>
+  </body>
+</html>
